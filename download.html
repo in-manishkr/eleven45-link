@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Download Eleven45 Link</title>
+<meta name="description" content="Download the Eleven45 Link computer app for Mac or Windows.">
+<link rel="stylesheet" href="style.css"></head>
+<body><main>
+<nav><a href="./">Home</a><a href="download.html">Download</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav>
+<h1>Get Eleven45 Link for your computer</h1>
+<p class="muted">Install the free computer app, then pair your phone with it.</p>
+
+<div class="dl" id="dl-mac">
+  <a class="btn" href="https://github.com/in-manishkr/eleven45-link/releases/latest/download/Eleven45-Link-mac.dmg">Download for Mac</a>
+  <p class="muted small">macOS 13 or later · Apple silicon and Intel</p>
+</div>
+<div class="dl" id="dl-win">
+  <span class="btn off">Windows: coming soon</span>
+  <p class="muted small">Windows 10 or 11 · 64-bit · being tested now</p>
+</div>
+<p class="small" id="other"></p>
+
+<h2>Set up in three steps</h2>
+<ol class="steps">
+<li><strong>Install it.</strong> <span class="mac-only">Open the downloaded file and drag Eleven45 Link into Applications.</span><span class="win-only">Run the installer.</span><span class="both">Mac: open the file and drag Eleven45 Link into Applications. Windows: run the installer.</span></li>
+<li><strong>Open it.</strong> It lives in the <span class="mac-only">menu bar</span><span class="win-only">system tray</span><span class="both">menu bar (Mac) or system tray (Windows)</span> and shows a QR code. <span class="mac-only">macOS asks you to allow Accessibility so your phone can move the mouse and type; the app walks you through it.</span></li>
+<li><strong>Pair your phone.</strong> Open Eleven45 Link on your phone, tap <strong>Scan QR code</strong> and point it at the code. Phone and computer must be on the same Wi-Fi.</li>
+</ol>
+
+
+<h2>Phone app</h2>
+<p>Eleven45 Link for iPhone and Android is coming soon to the App Store and Google Play.</p>
+
+<p class="muted small">All versions and release notes: <a href="https://github.com/in-manishkr/eleven45-link/releases">releases</a>.</p>
+<footer>Eleven45 Link by Eleven45 · <a href="privacy.html">Privacy</a> · <a href="support.html">Support</a></footer>
+</main>
+<script>
+// Show the button for the visitor's computer first; phones and unknown systems see both.
+(function () {
+  var ua = navigator.userAgent || "", plat = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || "";
+  var mobile = /iPhone|iPad|Android|Mobile/i.test(ua) || (/Mac/i.test(plat) && navigator.maxTouchPoints > 1);
+  var os = mobile ? null : /Win/i.test(plat + ua) ? "win" : /Mac/i.test(plat + ua) ? "mac" : null;
+  document.documentElement.className = os ? "os-" + os : "os-both";
+  if (os) {
+    var other = os === "mac" ? "win" : "mac";
+    document.getElementById("dl-" + other).style.display = "none";
+    var a = document.getElementById("dl-" + other).querySelector("a");
+    document.getElementById("other").innerHTML = a
+      ? 'Also for <a href="' + a.href + '">Mac (macOS 13+)</a>'
+      : "Windows 10/11 version coming soon.";
+  }
+})();
+</script>
+</body></html>
