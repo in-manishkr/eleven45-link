@@ -5,24 +5,56 @@
 <nav><a href="./">Home</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav>
 <h1>Privacy policy</h1>
 <p class="muted">Last updated 29 December 2026</p>
-<p>Eleven45 Link does not collect, sell or share your personal data. There are no accounts, no ads, no analytics and no tracking.</p>
-<h2>What stays on your devices</h2>
-<p>The phone app and the computer app talk directly to each other over your local network, encrypted end to end. Your taps, typing, clipboard (if you turn on clipboard sync), and what's playing on your computer only travel between your own paired devices. We don't run servers that receive them.</p>
-<p>Each paired device stores a few things locally: the other device's name and pairing key, your settings, and (for the free trial) when your trial started. The phone's name is shown on your computer so you can tell your phones apart.</p>
+<p>This policy covers the Eleven45 Link phone app (iPhone and Android) and the Eleven45 Link computer app (Mac and Windows), made by Manish Kumar (Eleven45), India.</p>
+<p><strong>In short:</strong> we don't collect, sell or share your personal data. There are no accounts, ads, analytics or tracking, and we run no servers that receive anything from the apps.</p>
+
+<h2>Between your phone and your computer</h2>
+<p>The phone app and the computer app talk directly to each other over your local network. The connection is encrypted end to end, and the phone checks that it's talking to the computer it paired with. What travels over it stays between your own paired devices:</p>
+<ul>
+<li>your taps, mouse movements and typing,</li>
+<li>your clipboard text, only if you turn on clipboard sync,</li>
+<li>what's playing on the computer (title, artist, album, artwork) and the app in front,</li>
+<li>your phone's name (for example "Manish's iPhone"), so your computer can list your phones,</li>
+<li>your computer's name and network hardware (MAC) address, so the phone can find it and wake it,</li>
+<li>Premium status: the store's purchase receipt or trial date, so Premium also works on the computer.</li>
+</ul>
+
+<h2>What each device stores</h2>
+<p><strong>Phone:</strong> the computers you paired (name, address, pairing key, MAC address for waking), your settings and remotes, and your Premium or trial status.</p>
+<p><strong>Computer:</strong> the phones you paired (name and pairing key), its own pairing key (in the macOS Keychain or Windows Credential Manager), your settings, Premium receipts and trial start dates from your phones, and log files. The logs record events such as which phone connected and when, and errors. They stay on the computer; they're only shared if you choose to send them to us when asking for help.</p>
+<p>To delete this data, tap <strong>Forget</strong> next to a phone on the computer (or a computer on the phone), or uninstall the app. Uninstalling the computer app leaves its log folder behind; you can delete it yourself (on a Mac: ~/Library/Logs/Eleven45 Link).</p>
+
+<h2>Free trial</h2>
+<p>The 7-day trial can be used once. On iPhone, the App Store keeps the trial's start date as a free in-app item. On Android, the app makes a one-way code from the phone's Android ID (it can't be turned back into the ID) and your paired computers remember which code started a trial and when. The code never leaves your phone and your own computers.</p>
+
 <h2>Purchases</h2>
-<p>Purchases are handled by the App Store or Google Play. We never see your payment details. The app keeps the store's purchase receipt on your devices so Premium works offline, and your computer checks it locally.</p>
+<p>Purchases are handled entirely by the App Store or Google Play; we never see your payment details or your Apple or Google account. The app keeps the store's receipt (product, order number, date) on your phone and your paired computers, so Premium works offline. Your computer checks the receipt's signature itself, without contacting anyone. The phone checks with the store at start-up to notice refunds.</p>
+
 <h2>Internet use</h2>
-<p>The app connects to the internet only to talk to the App Store or Google Play for purchases, and to show album artwork, which is loaded from the music service's own server (for example Apple Music or Spotify).</p>
+<p>The apps use the internet only for:</p>
+<ul>
+<li><strong>Purchases:</strong> the phone talks to the App Store or Google Play.</li>
+<li><strong>Album artwork on a Mac:</strong> to show the cover of a song playing in Music or Spotify, the Mac app sends the song's title and artist, and your country (from your Mac's region setting), to Apple's public iTunes Search service, then downloads the cover. Nothing else is sent. Apple's privacy policy applies to that request.</li>
+<li><strong>Spotify artwork:</strong> when the Mac can read Spotify directly, the phone loads the cover image from Spotify's servers.</li>
+</ul>
+<p>Windows reads artwork from Windows itself and makes no such request.</p>
+
 <h2>Permissions</h2>
 <ul>
-<li>Camera (phone): only to scan the pairing QR code. Images are not stored or sent anywhere.</li>
-<li>Local network (phone): to find and connect to your computer.</li>
-<li>Accessibility (Mac): to move the mouse and type on your Mac.</li>
-<li>Automation (Mac, optional): to read what's playing in Music or Spotify.</li>
+<li><strong>Camera</strong> (phone): only to scan the pairing QR code. Nothing is recorded or stored.</li>
+<li><strong>Local network</strong> (phone): to find and connect to your computer, and to send Wake-on-LAN packets.</li>
+<li><strong>Accessibility</strong> (Mac): to move the mouse and type on your Mac.</li>
+<li><strong>Automation</strong> (Mac, optional, only if you allow it in System Settings): to read the exact playback position from Music or Spotify.</li>
+<li><strong>Firewall rule</strong> (Windows): the installer allows the app on private networks so your phone can reach it.</li>
 </ul>
+
 <h2>Children</h2>
-<p>The app doesn't knowingly collect any data from anyone, including children.</p>
+<p>The apps don't collect personal data from anyone, including children.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be posted on this page with a new date.</p>
+
 <h2>Contact</h2>
 <p>Questions about this policy: <a href="https://github.com/in-manishkr/eleven45-link/issues">open an issue</a>.</p>
-<footer>Eleven45</footer>
+<footer>Eleven45 Link by Eleven45 · <a href="privacy.html">Privacy</a> · <a href="support.html">Support</a></footer>
 </main></body></html>
